@@ -1,7 +1,9 @@
-10X10 board for the game 
-main class with 3 normal testcase and 2 wrong input case
-abstract jump class
-snake and ladder will extend the jump 
-dice roll class
-movement and position class , which also contians winner logic
-hashmap collection to find snake and ladder in a particular position
+- 10x10 board (positions 1 to 100) for 2 players in `Board.java`, running random or fixed rolls via `play(n1, n2, rolls, start)`
+- `Main.java` with 3 normal test cases (full 2-player game, ladder and snake, overshoot and exact win) and 2 wrong-input cases (dice value 7, empty player name)
+- Abstract `Jump` class with `jump(byte pos)`
+- `Snake` and `Ladder` extend `Jump`
+- `HashMap<Byte, Byte>` in `Snake` and `Ladder` for O(1) lookup by position
+- `DiceRoll` class to roll values from 1 to 6
+- `Movement` class to track player name, position, overshoot rule, snake/ladder jumps, and winner logic at 100
+- `InvalidMoveException` custom exception for empty player name, invalid start position (not 0 to 100), and invalid dice step (not 1 to 6)
+- `GenericList.java` exists in the folder but is unused by the game
